@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Kelly Fansler
 
-<!--
-**KellyFansler/KellyFansler** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a solo founder building scheduling and operations software for clubs, communities, and small organizations.
 
-Here are some ideas to get you started:
+## Products
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[HoldATime](https://holdatime.com)** — reservation and booking software. The product is live, with early paying subscribers, pilot clubs, and a review on Capterra / Software Advice.
+- **[HOAResidents](https://hoaresidents.com)** — HOA and community management.
+- **OrgWisely** and **GetMyShifts** — additional products on the same platform.
+
+The source for these products is a private Next.js monorepo, deployed on Vercel, with Supabase and Stripe Connect.
+
+## How I build
+
+I work in Cursor with a small team of AI agents for planning, testing, monitoring, and research, including Grok Bot.
+
+## Links
+
+- [holdatime.com](https://holdatime.com)
+- [hoaresidents.com](https://hoaresidents.com)
