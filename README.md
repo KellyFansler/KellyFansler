@@ -10,6 +10,10 @@ I'm a solo founder building scheduling and operations software for clubs, commun
 
 The source for these products is a private Next.js monorepo, deployed on Vercel, with Supabase and Stripe Connect.
 
+## Background
+
+I'm also Managing Partner at [Foraye Solutions Group](https://forayesolutionsgroup.com), a technology consulting firm that helps teams deliver projects faster.
+
 ## How I build
 
 I work in Cursor with a small team of AI agents for planning, testing, monitoring, and research, including Grok Bot.
@@ -18,3 +22,4 @@ I work in Cursor with a small team of AI agents for planning, testing, monitorin
 
 - [holdatime.com](https://holdatime.com)
 - [hoaresidents.com](https://hoaresidents.com)
+- [LinkedIn](https://www.linkedin.com/in/kelly-fansler/)
